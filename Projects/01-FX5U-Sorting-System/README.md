@@ -1,54 +1,62 @@
-# 01 — FX5U Multi-station Conveyor Sorting System
+# 项目01：三菱FX5U多工位输送分拣系统
 
-**Platform:** Mitsubishi FX5U / GX Works3  
-**Verification:** Not yet verified; evidence will be added as work is completed.  
-**Purpose:** Develop a complete small-scale sorting-cell project from process requirements through electrical design, PLC logic, simulation, and test documentation.
+**控制平台：** 三菱FX5U PLC  
+**编程软件：** GX Works3  
+**项目类型：** 输送线与气动执行机构顺序控制  
+**当前状态：** 项目规划与方案设计阶段，待逐步补充程序、图纸和测试证据。
 
-## 1. Functional scope
+## 1. 项目目标
 
-- Conveyor start/stop and run-state management.
-- Workpiece presence and position detection.
-- Sorting decision and pneumatic cylinder actuation.
-- Automatic / manual modes with mode-transition rules.
-- Cylinder extend/retract confirmation and timeout handling.
-- Emergency-stop interface assumptions, restart inhibition, alarms, and fault reset.
+设计一套由输送线、工件检测传感器和气动分拣机构组成的小型自动分拣系统。通过PLC实现工件检测、位置判断、分拣动作、运行模式切换和异常报警，形成从工艺分析到程序仿真的完整项目案例。
 
-Safety functions must be designed and validated separately according to applicable standards. A simulated PLC interlock is not a certified safety function.
+## 2. 主要功能规划
 
-## 2. Deliverables
+- 输送线启动、停止及运行状态管理。
+- 工件到位检测与分拣条件判断。
+- 气缸伸出、缩回及到位信号检测。
+- 自动运行与手动操作模式。
+- 设备动作互锁及状态切换管理。
+- 气缸动作超时、传感器异常等故障报警。
+- 故障复位及重新启动条件管理。
 
-| Section | Planned evidence |
+涉及急停等安全功能时，应依据适用标准单独设计和验证。普通PLC程序中的互锁逻辑不能直接等同于经过认证的安全功能。
+
+## 3. 计划形成的工程成果
+
+| 模块 | 计划提交的内容 |
 |---|---|
-| Requirements | Process description, sequence, operating modes, fault list |
-| Architecture | Functional block diagram, state model, sequence chart |
-| Electrical design | EPLAN schematics, terminal plan, cable / device list, BOM |
-| Layout | AutoCAD equipment and panel layout where useful |
-| PLC program | GX Works3 project, device comments, program structure |
-| Simulation | Simulator setup, I/O forcing table, scene screenshots if available |
-| Testing | Test cases, expected / actual results, defect log |
+| 工艺分析 | 工艺流程、动作顺序、运行模式及异常工况 |
+| 系统方案 | 系统结构图、控制流程图、状态转换关系 |
+| 电气设计 | EPLAN电气原理图、端子图、设备清单及物料清单 |
+| 工程绘图 | AutoCAD设备布局图及相关工程图纸 |
+| PLC程序 | GX Works3工程文件、程序注释、设备地址说明 |
+| 仿真验证 | 仿真配置、输入输出测试过程及运行截图 |
+| 测试记录 | 测试用例、预期结果、实际结果和问题记录 |
 
-## 3. Initial I/O concept
+## 4. 初步I/O信号规划
 
-Create the definitive I/O list before implementation. Candidate signals include Start, Stop, Reset, Auto/Manual selector, workpiece sensor, cylinder retracted/extended sensors, conveyor output, and solenoid outputs. Addresses must be assigned to the selected FX5U hardware and documented in the I/O template.
+拟包含启动按钮、停止按钮、复位按钮、自动/手动选择开关、工件检测传感器、气缸伸出/缩回到位传感器、输送电机控制输出及电磁阀控制输出等信号。
 
-## 4. Test scenarios
+最终I/O地址需根据选定的FX5U CPU及扩展模块确定，并统一记录在项目I/O点表中。
 
-1. Normal start, workpiece detection, and sorting cycle.
-2. No workpiece detected.
-3. Cylinder fails to reach extend confirmation before timeout.
-4. Cylinder fails to return.
-5. Stop request during each process state.
-6. Mode change while automatic cycle is active.
-7. Power-up / reset behavior and prevention of unintended restart.
+## 5. 计划测试项目
 
-## 5. Completion checklist
+1. 正常启动、工件检测与分拣流程。
+2. 无工件时设备的运行状态。
+3. 气缸伸出不到位或动作超时。
+4. 气缸缩回不到位或动作超时。
+5. 在不同工艺步骤发出停止指令。
+6. 自动运行过程中切换手动模式。
+7. 设备复位及重新启动条件检查。
 
-- [ ] Requirements and sequence approved
-- [ ] I/O list completed
-- [ ] Electrical drawings reviewed
-- [ ] PLC program compiled
-- [ ] Logic simulation evidence captured
-- [ ] Test cases executed and results recorded
-- [ ] Known limitations documented
+## 6. 项目完成情况
 
-Do not claim physical commissioning until a real hardware test has been performed.
+- [ ] 完成工艺需求与动作流程分析
+- [ ] 完成I/O点表
+- [ ] 完成电气原理图及接线设计
+- [ ] 完成PLC程序并通过编译
+- [ ] 完成PLC逻辑仿真
+- [ ] 完成测试用例并记录结果
+- [ ] 整理项目截图、图纸及工程文件
+
+**验证说明：** 在实际连接PLC、传感器和执行机构之前，不将程序仿真描述为实物调试或现场调试。
