@@ -1,20 +1,24 @@
-# Simulation and Verification Methodology
+# 仿真与验证方法
 
-## Verification levels
+## 一、验证等级
 
-| Level | Meaning | Acceptable evidence |
+| 等级 | 验证内容 | 可提供的证明材料 |
 |---|---|---|
-| L1 | Design review | Reviewed requirements, I/O list, schematics, code review |
-| L2 | PLC logic simulation | Simulator project, test setup, screenshots, test log |
-| L3 | Equipment-scene simulation | Scene file, mapping, screenshots, executed scenarios |
-| L4 | Physical hardware test | Hardware list, wiring photos, measured results, test report |
-| L5 | Site commissioning | Site-specific commissioning records and authorized evidence |
+| L1 | 设计审查 | 工艺需求、I/O点表、电气图纸及程序审查记录 |
+| L2 | PLC逻辑仿真 | 仿真工程、测试条件、运行截图及测试记录 |
+| L3 | 设备场景仿真 | 虚拟设备场景、I/O映射、运行截图及测试记录 |
+| L4 | 实物测试 | 实际硬件清单、接线照片、测量结果及测试报告 |
+| L5 | 现场调试 | 实际设备或生产现场的调试记录及相关证明 |
 
-## Rules
+## 二、记录要求
 
-- Label every result with its verification level.
-- Record simulator / software versions and relevant configuration.
-- Include normal, boundary, and fault cases.
-- Distinguish expected behavior from observed behavior.
-- Record failures and unresolved limitations.
-- A successful simulation does not prove electrical compatibility, real actuator performance, safety compliance, or site readiness.
+- 每项测试均应标明验证等级。
+- 记录仿真软件版本及关键配置。
+- 测试应覆盖正常工况、边界条件和异常工况。
+- 区分预期结果与实际观察结果。
+- 记录测试失败、未解决问题和已知限制。
+- 仿真成功不代表电气兼容性、真实执行机构性能、安全合规性或现场运行能力已经得到验证。
+
+## 三、作品集展示原则
+
+截图应能说明测试对象、操作条件和实际结果。不能只展示程序画面而不说明验证了什么，也不能将软件仿真截图描述为实体设备运行照片。
