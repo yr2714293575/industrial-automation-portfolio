@@ -1,45 +1,51 @@
-# 02 — FX5U Multi-position Motion Control
+# 项目02：三菱FX5U多位置定位控制系统
 
-**Platform:** Mitsubishi FX5U / GX Works3  
-**Verification:** Planned.  
-**Purpose:** Demonstrate a structured positioning-control application, including homing, move commands, limit handling, and diagnostics.
+**控制平台：** 三菱FX5U PLC  
+**编程软件：** GX Works3  
+**项目类型：** 脉冲输出与定位控制  
+**当前状态：** 规划阶段。
 
-## Functional scope
+## 1. 项目目标
 
-- Axis enable / ready state and command validation.
-- Homing sequence with origin sensor and travel limits.
-- Absolute or relative positioning (select and document the supported mode).
-- Multiple target positions and speed selection.
-- Busy / done / error state handling.
-- Software travel limits, timeout, stop, and reset behavior.
+设计一套多目标位置控制案例，重点展示原点回归、位置指令管理、速度设定、运行状态监控、限位保护和故障处理等控制逻辑。
 
-## Engineering deliverables
+## 2. 主要功能规划
 
-- Motion requirements and timing assumptions.
-- PLC I/O list and pulse / direction or network interface definition.
-- Driver and motor selection assumptions, wiring concept, and parameter record.
-- GX Works3 project with clear command/state separation.
-- Simulator evidence for command sequencing and fault logic.
-- Hardware test report only if a compatible drive and motor are physically available.
+- 轴使能及运行准备状态管理。
+- 基于原点传感器的回原点流程。
+- 多个目标位置的选择与定位控制。
+- 位置、速度等运动参数管理。
+- 运动中、完成、异常等状态判断。
+- 正负限位、超时和停止指令处理。
+- 故障复位及再次运行条件管理。
 
-## Verification boundary
+## 3. 计划形成的工程成果
 
-A PLC logic simulator can verify command sequencing and interlocks, but cannot prove real motor movement, positioning accuracy, acceleration behavior, or electrical noise immunity. Those require the actual drive, motor, wiring, and measurement setup.
+- 定位控制需求说明及动作时序。
+- PLC输入输出分配和脉冲/方向等接口定义。
+- 驱动器与电机选型依据、接线方案及参数记录。
+- GX Works3程序及关键逻辑说明。
+- 定位指令、状态切换和异常处理仿真记录。
+- 如后续具备真实驱动器与电机，再补充实物测试报告。
 
-## Test scenarios
+## 4. 计划测试项目
 
-- Homing success and homing timeout.
-- Positive and negative limit activation.
-- Move to each target position.
-- Invalid target / command while busy.
-- Stop during motion command and reset after fault.
-- Power cycle and re-homing requirements.
+1. 正常回原点及回原点超时处理。
+2. 正负限位触发后的处理。
+3. 多个目标位置的定位指令执行。
+4. 运动过程中重复下发指令。
+5. 运动过程中停止及故障复位。
+6. 断电重启后的回原点要求。
 
-## Completion checklist
+## 5. 仿真能力边界
 
-- [ ] Motion specification
-- [ ] I/O and drive interface definition
-- [ ] Homing and positioning logic
-- [ ] Logic simulation
-- [ ] Drive parameter documentation
-- [ ] Physical axis test (only if performed)
+PLC逻辑仿真可以用于检查指令调用、状态切换和异常处理，但不能证明电机真实运动、定位精度、加减速表现或电气抗干扰能力。上述内容需要使用实际驱动器、电机、接线和测量条件进行验证。
+
+## 6. 项目完成情况
+
+- [ ] 完成运动控制需求说明
+- [ ] 完成I/O及驱动器接口定义
+- [ ] 完成回原点和多位置控制程序
+- [ ] 完成逻辑仿真
+- [ ] 整理驱动器参数与接线资料
+- [ ] 如具备实物条件，完成实际轴测试
