@@ -1,0 +1,14 @@
+# TIA Portal / PLC engineering temporary files (review before ignoring project-specific files)
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Exports and temporary simulation artifacts
+*.cache
+*.lock
