@@ -1,19 +1,21 @@
-# Engineering Standards
+# 工程设计规范
 
-This folder contains shared conventions used across projects.
+本目录用于整理各项目通用的工程设计和文档规范。
 
-## Naming and documentation
+## 一、命名与文档要求
 
-- Use consistent signal names and include plain-language comments.
-- Separate physical I/O, internal states, commands, and alarms.
-- Document units, scaling, normally-open / normally-closed assumptions, and signal polarity.
-- Keep drawings, PLC tags, HMI tags, and I/O lists consistent.
-- Record software version, PLC CPU model, module configuration, and project revision.
+- 信号名称应统一、明确，并添加必要的中文注释。
+- 区分物理输入输出、内部状态、控制指令和报警信号。
+- 对信号单位、量程、常开/常闭触点及有效电平作出说明。
+- 保持电气图纸、PLC变量、人机界面变量和I/O点表一致。
+- 记录PLC CPU型号、扩展模块配置、软件版本及项目修订版本。
 
-## Design review
+## 二、设计审查
 
-Before implementation, review process sequence, operating modes, interlocks, abnormal states, restart behavior, and maintenance access. Identify safety-related functions explicitly and do not treat ordinary PLC logic as a substitute for certified safety hardware or validated safety software.
+程序实施前，应检查工艺流程、运行模式、动作互锁、异常状态、停止与重新启动逻辑，以及设备维护需求。
 
-## Change control
+涉及安全功能的部分应单独识别，并依据适用标准进行设计和验证。普通PLC控制逻辑不能替代经过认证的安全硬件或安全控制系统。
 
-Each meaningful revision should record date, change summary, affected files, and test impact. Never overwrite evidence in a way that hides a previous test failure.
+## 三、版本与变更记录
+
+每次重要修改应记录日期、修改内容、影响文件和对测试结果的影响。保留必要的历史测试记录，不通过覆盖文件隐藏此前发现的问题。
