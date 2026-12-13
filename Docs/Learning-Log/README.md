@@ -1,14 +1,15 @@
-# Learning and Revision Log
+# 学习与项目实践记录
 
-Use this folder to record learning that directly supports project deliverables. Keep entries concise and evidence-oriented.
+本目录用于记录与工程项目直接相关的学习内容和实践过程。记录应简洁，并尽量对应实际完成的练习或项目文件。
 
-Suggested entry fields:
-- Date and topic
-- Related project
-- Concept / instruction studied
-- Small exercise completed
-- File or screenshot produced
-- What remains unclear
-- Next action
+建议每条记录包含：
 
-Avoid listing a course as a skill without a corresponding exercise or project artifact.
+- 日期及学习主题
+- 对应项目
+- 学习的指令、功能或工程知识
+- 实际完成的练习
+- 生成的程序、图纸或截图
+- 尚未解决的问题
+- 下一步计划
+
+不建议只罗列课程名称或软件名称。应以实际练习和项目成果作为能力证明。
