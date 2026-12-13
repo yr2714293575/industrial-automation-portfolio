@@ -1,42 +1,48 @@
-# 03 — S7-1200 Integrated Automation Workstation
+# 项目03：西门子S7-1200自动化综合工作站
 
-**Platform:** Siemens S7-1200 / TIA Portal  
-**Verification:** Planned.  
-**Purpose:** Build a small integrated workstation emphasizing maintainable PLC structure, HMI operation, and industrial communication.
+**控制平台：** 西门子S7-1200 PLC  
+**编程软件：** TIA Portal（博途）  
+**人机界面：** 计划使用WinCC  
+**当前状态：** 规划阶段。
 
-## Functional scope
+## 1. 项目目标
 
-- Operating modes, sequence control, permissives, and alarms.
-- Structured program organization using suitable OB, FB, FC, and DB blocks.
-- LAD and/or SCL implementation with documented design choices.
-- HMI overview, manual controls, alarm display, and diagnostics.
-- PROFINET device / connection configuration where supported by the selected setup.
-- PLCSIM logic verification; Factory I/O scene verification if available.
+设计一套小型自动化工作站控制方案，重点展示西门子PLC硬件组态、程序结构设计、人机界面、工业通信和仿真验证能力。
 
-## Deliverables
+## 2. 主要功能规划
 
-- Process description and functional design.
-- Hardware configuration and network topology.
-- I/O list and tag naming convention.
-- PLC block architecture and source project.
-- HMI screen captures and tag / alarm list.
-- Simulation setup and reproducible test cases.
+- 自动/手动运行模式及顺序控制。
+- 设备运行许可、动作互锁和故障报警。
+- 根据控制需求组织OB、FB、FC和DB程序块。
+- 使用梯形图（LAD）和/或结构化控制语言（SCL）实现控制逻辑。
+- 设计设备总览、手动操作、状态监控和报警画面。
+- 根据所选硬件和仿真环境配置PROFINET通信。
+- 使用PLCSIM进行程序仿真；条件允许时结合Factory I/O进行设备场景仿真。
 
-## Test scenarios
+## 3. 计划形成的工程成果
 
-- Normal automatic sequence.
-- Manual operation and permissive rejection.
-- Sensor disagreement / missing feedback.
-- Communication or device fault behavior where simulated.
-- Alarm acknowledgement and recovery.
-- Restart behavior after STOP / RUN or simulated power interruption.
+- 工艺说明与控制方案。
+- PLC硬件组态及网络拓扑。
+- I/O点表、变量命名规范。
+- PLC程序块结构及工程文件。
+- HMI画面、变量表和报警清单。
+- 仿真配置、测试用例和结果记录。
 
-## Completion checklist
+## 4. 计划测试项目
 
-- [ ] TIA Portal project
-- [ ] Hardware and network configuration
-- [ ] PLC blocks and tag documentation
-- [ ] HMI screens
-- [ ] PLCSIM tests
-- [ ] Scene simulation (if used)
-- [ ] Test report and limitations
+1. 自动运行完整流程。
+2. 手动操作及运行许可条件检查。
+3. 传感器信号异常或反馈缺失。
+4. 仿真环境下的通信或设备故障处理。
+5. 报警确认与故障恢复。
+6. 停止、重新启动及断电恢复后的状态检查。
+
+## 5. 项目完成情况
+
+- [ ] 完成TIA Portal工程
+- [ ] 完成硬件组态和网络配置
+- [ ] 完成PLC程序块及变量注释
+- [ ] 完成人机界面画面
+- [ ] 完成PLCSIM程序仿真
+- [ ] 如条件允许，完成设备场景仿真
+- [ ] 整理测试报告及项目说明
