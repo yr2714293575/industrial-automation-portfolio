@@ -1,63 +1,66 @@
-# Industrial Automation Engineering Portfolio
+# 工业自动化与PLC工程作品集
 
-> PLC & Electrical Automation | Mitsubishi FX5U · Siemens S7-1200 · Electrical Design · HMI · Simulation
+> 求职方向：PLC工程师 / 电气自动化工程师  
+> 技术方向：三菱FX5U、 西门子S7-1200、PLC程序设计、电气设计、人机界面与设备仿真
 
-This repository documents my learning and engineering practice in industrial automation. It is organized **around complete projects**, not around individual software tools. Each project collects its requirements, architecture, electrical design, PLC logic, HMI, simulation, tests, and evidence in one place.
+本仓库用于展示本人在工业自动化领域的项目实践、工程设计思路和阶段性学习成果。作品集以**完整工程项目**为核心组织方式，每个项目尽量按照实际工程流程呈现：工艺需求、系统方案、I/O分配、电气设计、PLC程序、人机界面、仿真验证和测试记录。
 
-## Project index
+目前仓库处于建设阶段。项目状态和验证结果均按实际完成情况更新，不将学习计划、软件仿真或设计设想描述为已完成的现场工程经验。
 
-| Project | Platform | Scope | Status |
+## 一、项目目录
+
+| 项目 | 控制平台 | 主要内容 | 当前状态 |
 |---|---|---|---|
-| [01 — Multi-station conveyor sorting system](Projects/01-FX5U-Sorting-System/README.md) | Mitsubishi FX5U | Conveyor, sensors, pneumatic sorting, modes, interlocks, alarms | Planned / in development |
-| [02 — Multi-position motion control](Projects/02-FX5U-Positioning-Control/README.md) | Mitsubishi FX5U | Homing, positioning, speed profiles, limits, fault handling | Planned |
-| [03 — Integrated automation workstation](Projects/03-S7-1200-Automation-Cell/README.md) | Siemens S7-1200 | TIA Portal, structured PLC software, HMI, PROFINET, simulation | Planned |
-| [04 — Cross-platform implementation](Projects/04-Cross-Platform-Implementation/README.md) | FX5U + S7-1200 | Same process requirements implemented on two PLC platforms | Planned |
+| [01 三菱FX5U多工位输送分拣系统](Projects/01-FX5U-Sorting-System/README.md) | 三菱FX5U | 输送线、传感器检测、气缸分拣、自动/手动控制、故障处理 | 规划与设计阶段 |
+| [02 三菱FX5U多位置定位控制系统](Projects/02-FX5U-Positioning-Control/README.md) | 三菱FX5U | 原点回归、多位置控制、速度控制、限位与报警 | 规划阶段 |
+| [03 西门子S7-1200自动化工作站](Projects/03-S7-1200-Automation-Cell/README.md) | 西门子S7-1200 | 博途程序设计、人机界面、PROFINET通信与仿真 | 规划阶段 |
+| [04 三菱与西门子PLC跨平台实现](Projects/04-Cross-Platform-Implementation/README.md) | FX5U / S7-1200 | 同一工艺需求在不同PLC平台上的实现与比较 | 规划阶段 |
 
-> Status is deliberately conservative. A project is not marked complete until its files and verification evidence are actually present.
+> 项目状态会随着实际成果更新。只有已经完成并有相应文件或测试记录支撑的内容，才会标记为已完成。
 
-## Software and skill navigation
+## 二、技术能力与项目成果索引
 
-| Skill / tool | Where its engineering evidence belongs |
+| 技术方向 / 软件 | 对应项目及成果位置 |
 |---|---|
-| Mitsubishi GX Works3 | Projects 01, 02 |
-| Siemens TIA Portal | Project 03 |
-| EPLAN | Each project's Electrical Design section |
-| AutoCAD | Each project's layout / mechanical-interface drawings |
-| HMI / WinCC | Project 03 |
-| GX Simulator / PLCSIM / Factory I/O | Each project's Simulation and Testing sections |
-| Excel / CSV | I/O lists, BOMs, test records, commissioning checklists |
+| 三菱PLC、GX Works3 | 项目01、项目02：控制程序与调试记录 |
+| 西门子PLC、TIA Portal（博途） | 项目03：硬件组态与控制程序 |
+| EPLAN电气设计 | 各项目：电气原理图、端子图及设备清单 |
+| AutoCAD绘图 | 各项目：设备布局图及相关工程图纸 |
+| 人机界面（HMI）、WinCC | 项目03：操作画面、状态显示与报警 |
+| PLC仿真、设备场景仿真 | 各项目：仿真过程、测试用例与结果 |
+| Excel数据整理 | 各项目：I/O点表、物料清单、测试记录 |
 
-Tools are indexes to evidence; they are not separate portfolio projects.
+软件名称仅作为技术索引，具体能力以对应项目中的程序、图纸和测试材料为依据。
 
-## Verification levels
+## 三、项目验证说明
 
-- **L1 — Design review:** requirements, architecture, I/O allocation, drawings, and program review.
-- **L2 — PLC logic simulation:** program behavior tested in a PLC simulator.
-- **L3 — Equipment-scene simulation:** process behavior tested in a virtual machine / Factory I/O scene.
-- **L4 — Physical hardware test:** real PLC and low-voltage I/O bench testing.
-- **L5 — Site commissioning:** installation and commissioning in an actual production environment.
+为明确区分设计能力与实际设备经验，项目采用以下验证等级：
 
-The current portfolio starts as a software-only learning portfolio. Each project must state exactly which levels have been completed. Simulation is not represented as physical hardware testing or site commissioning.
+- **L1 设计审查：** 工艺需求、系统方案、I/O点表、电气图纸及程序逻辑审查。
+- **L2 PLC逻辑仿真：** 使用PLC仿真软件验证程序逻辑和状态切换。
+- **L3 设备场景仿真：** 使用Factory I/O等工具验证虚拟设备运行过程。
+- **L4 实物测试：** 使用真实PLC、传感器、执行器及低压控制回路进行测试。
+- **L5 现场调试：** 在实际设备或生产现场完成安装调试与运行验证。
 
-## Engineering workflow
+当前作品集以软件设计和仿真练习为起点。每个项目会如实注明已完成的验证等级，不以仿真结果代替实物测试或现场调试经历。
 
-1. Define process requirements and operating states.
-2. Build the system architecture and I/O list.
-3. Design electrical interfaces and safety-related boundaries.
-4. Implement PLC state logic, interlocks, alarms, and diagnostics.
-5. Add HMI operation and status where applicable.
-6. Simulate normal, boundary, and fault scenarios.
-7. Record test results and unresolved issues.
-8. Publish source files, screenshots, and revision notes.
+## 四、工程实施流程
 
-## Repository structure
+1. 分析设备工艺要求，明确运行模式和异常工况。
+2. 制定系统控制方案，绘制流程图并规划设备结构。
+3. 编制I/O点表，明确传感器、执行器与PLC信号关系。
+4. 完成电气原理图、接线方案及必要的设备清单。
+5. 编写PLC控制程序，完善状态控制、联锁和故障报警。
+6. 根据项目需要设计人机界面。
+7. 开展程序仿真和测试，记录测试结果及问题。
+8. 整理工程文件、项目说明和版本修改记录。
 
-```text
-Projects/       Project-centered engineering deliverables
-Docs/           Shared engineering standards and learning records
-Templates/      Reusable project, I/O, and test templates
-```
+## 五、仓库目录说明
 
-## About
+- `Projects/`：以完整工程项目为单位，集中存放项目设计与验证成果。
+- `Docs/`：工程规范、仿真验证方法和学习记录。
+- `Templates/`：项目报告、I/O点表及测试记录模板。
 
-This is a developing portfolio. Only personally completed work and verifiable evidence will be presented as completed. Vendor software names and product names are used to identify the engineering environment; this repository is not affiliated with their vendors.
+## 六、说明
+
+本作品集持续更新。所有项目成果以仓库内实际提交的程序、图纸、截图和测试记录为准。尚未完成的内容会明确标注为规划或开发中，不虚构实体设备测试和现场工程经历。
