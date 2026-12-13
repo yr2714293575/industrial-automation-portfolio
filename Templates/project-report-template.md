@@ -1,29 +1,30 @@
-# Project Title
+# 项目名称
 
-## 1. Objective and scope
-Describe the process, intended result, and exclusions.
+## 1. 项目目标与范围
+说明设备工艺、项目目标、预期结果及本项目不涉及的内容。
 
-## 2. Requirements
-List functional requirements, operating modes, abnormal conditions, and acceptance criteria.
+## 2. 工艺需求
+列出功能需求、运行模式、异常工况和验收标准。
 
-## 3. System architecture
-Describe controller, I/O, drives, actuators, sensors, HMI, and communication.
+## 3. 系统方案
+说明控制器、输入输出设备、驱动器、执行机构、传感器、人机界面及通信关系。
 
-## 4. Electrical design
-Attach schematics, I/O wiring, terminal plan, cable list, device list, and BOM as applicable.
+## 4. 电气设计
+附电气原理图、I/O接线图、端子图、电缆清单、设备清单和物料清单等。
 
-## 5. PLC software design
-Describe program structure, state model, naming conventions, interlocks, alarms, and key logic.
+## 5. PLC程序设计
+说明程序结构、状态流程、变量命名、动作互锁、报警及关键控制逻辑。
 
-## 6. HMI and operation
-Describe screens, commands, status, alarms, and access assumptions.
+## 6. 人机界面与设备操作
+说明操作画面、控制指令、运行状态、报警信息及操作权限。
 
-## 7. Simulation and tests
-State verification level, environment, test cases, expected results, actual results, and evidence links.
+## 7. 仿真与测试
+注明验证等级、测试环境、测试用例、预期结果、实际结果及证据文件。
 
-## 8. Results and limitations
-Separate verified results from assumptions and remaining work.
+## 8. 项目结果与不足
+区分已经验证的结果、设计假设和仍待完成的内容。
 
-## 9. Revision history
-| Date | Revision | Change | Verification impact |
+## 9. 版本修改记录
+
+| 日期 | 版本 | 修改内容 | 对验证工作的影响 |
 |---|---|---|---|
