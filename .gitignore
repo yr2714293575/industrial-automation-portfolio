@@ -1,14 +1,14 @@
-# TIA Portal / PLC engineering temporary files (review before ignoring project-specific files)
+# TIA Portal及PLC工程临时文件（提交前请检查项目实际需要）
 *.bak
 *.tmp
 *.log
 .DS_Store
 Thumbs.db
 
-# IDE / editor
+# 开发工具临时目录
 .vscode/
 .idea/
 
-# Exports and temporary simulation artifacts
+# 仿真及缓存临时文件
 *.cache
 *.lock
