@@ -1,36 +1,37 @@
-# 04 — Cross-platform Process Implementation
+# 项目04：三菱与西门子PLC跨平台控制实现
 
-**Platforms:** Mitsubishi FX5U and Siemens S7-1200  
-**Verification:** Planned.  
-**Purpose:** Implement the same process requirements on two PLC platforms and compare engineering approaches.
+**控制平台：** 三菱FX5U、西门子S7-1200  
+**当前状态：** 规划阶段。
 
-## Method
+## 1. 项目目标
 
-This is not a line-by-line translation exercise. The process behavior, I/O semantics, operating modes, fault responses, and acceptance tests remain consistent, while program architecture follows each platform's strengths.
+选择一套明确的设备工艺需求，分别使用三菱FX5U和西门子S7-1200实现控制方案，并对两种平台在程序组织、I/O管理、功能实现和调试验证方面进行比较。
 
-## Comparison dimensions
+本项目不是简单地逐行翻译程序，而是在保持工艺要求、设备行为、故障响应和验收标准一致的前提下，采用适合各自平台的工程实现方式。
 
-- I/O mapping and device naming.
-- State-machine / sequence implementation.
-- Data organization and reusable function blocks.
-- Timer, counter, and edge-detection behavior.
-- Motion / high-speed functions where applicable.
-- HMI integration and diagnostics.
-- Simulation tooling and test coverage.
-- Maintainability and portability.
+## 2. 对比内容
 
-## Required evidence
+- I/O分配及设备信号命名。
+- 顺序控制与状态机实现方式。
+- 程序结构、数据组织及功能复用。
+- 定时器、计数器和边沿检测的使用。
+- 高速处理及运动控制功能（根据硬件支持情况）。
+- 人机界面和设备诊断方式。
+- 仿真工具、测试覆盖范围及维护便利性。
 
-- Shared process specification and I/O list.
-- Separate FX5U and S7-1200 source projects.
-- Equivalent test cases and results.
-- Side-by-side architecture comparison.
-- Documented differences, limitations, and lessons learned.
+## 3. 计划提交的成果
 
-## Completion checklist
+- 统一的工艺需求说明和I/O点表。
+- FX5U平台程序工程。
+- S7-1200平台程序工程。
+- 两个平台使用的对应测试用例及测试结果。
+- 程序结构与功能实现对比报告。
+- 平台差异、实现限制及改进总结。
 
-- [ ] Shared process requirements frozen
-- [ ] Platform A implementation
-- [ ] Platform B implementation
-- [ ] Equivalent tests executed
-- [ ] Comparison report
+## 4. 项目完成情况
+
+- [ ] 确定统一工艺需求
+- [ ] 完成三菱FX5U平台实现
+- [ ] 完成西门子S7-1200平台实现
+- [ ] 执行对应测试用例
+- [ ] 完成跨平台对比报告
