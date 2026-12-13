@@ -11,7 +11,7 @@
 
 | 项目 | 控制平台 | 主要内容 | 当前状态 |
 |---|---|---|---|
-| [01 三菱FX5U基础编程与典型控制案例集](Projects/01-FX5U-Basic-Cases/README.md) | 三菱FX5U | 15个基础与进阶案例，覆盖电机控制、定时计数、顺序控制、数据处理及特殊功能 | 总体方案已确定，案例待逐项开发 |
+| [01 三菱FX5U基础编程与典型控制案例集](Projects/01-FX5U-Basic-Cases/README.md) | 三菱FX5U | 15个基础与进阶案例，覆盖电机控制、定时计数、顺序控制、数据处理及特殊功能 | 15个案例文档框架已建立，待逐项实施 |
 | [02 三菱FX5U多工位输送分拣系统](Projects/01-FX5U-Sorting-System/README.md) | 三菱FX5U | 输送线、传感器检测、气缸分拣、自动/手动控制、故障处理 | 规划与设计阶段 |
 | [03 三菱FX5U多位置定位控制系统](Projects/02-FX5U-Positioning-Control/README.md) | 三菱FX5U | 原点回归、多位置控制、速度控制、限位与报警 | 规划阶段 |
 | [04 西门子S7-1200自动化工作站](Projects/03-S7-1200-Automation-Cell/README.md) | 西门子S7-1200 | 博途程序设计、人机界面、PROFINET通信与仿真 | 规划阶段 |
